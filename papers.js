@@ -52,7 +52,9 @@ papers.push(
   {date:'2025-12-29',year:2025,title:'AGRO-SQL: Agentic Group-Relative Optimization with High-Fidelity Data Synthesis',authors:'Cehua Yang, Dongyu Xiao, Junming Lin, …, <b>Wei Zhang</b>, et al.',venue:'arXiv · 2025',preprint:true,url:'https://arxiv.org/abs/2512.23366'},
   {date:'2026-09-15',year:2026,title:'SAVOR: Self-Aware Visual Grounding via Confidence-Calibrated Reinforcement Learning for Multimodal Hallucination Mitigation',authors:'Zixiu Ding, Zilin Zhao, Yingjie He, Xinlang Kang, Guansu Wang, <b>Wei Zhang†</b>',correspondingAuthors:['Wei Zhang'],venue:'ICONIP 2026',acceptedDate:'2026-08-14',url:'https://arxiv.org/abs/2609.16601'},
   {date:'2025-11-23',year:2025,title:'From Code Foundation Models to Agents and Applications: A Comprehensive Survey and Practical Guide to Code Intelligence',authors:'Jian Yang, Xianglong Liu, Weifeng Lv, …, <b>Wei Zhang</b>, et al.',venue:'arXiv · 2025',preprint:true,url:'https://arxiv.org/abs/2511.18538'},
-  {year:2026,title:'FailAlign: Failure-Aligned Bootstrapping for Long-Horizon HTML Based Code Generation Agents',authors:'Fanglin Xu, <b>Wei Zhang</b>, Jian Yang, Guo Chen, Liqun Yang, Zhoujun Li',venue:'Findings of EMNLP 2026',url:'https://aclanthology.org/2026.findings-emnlp.724/'}
+  {year:2026,title:'FailAlign: Failure-Aligned Bootstrapping for Long-Horizon HTML Based Code Generation Agents',authors:'Fanglin Xu, <b>Wei Zhang</b>, Jian Yang, Guo Chen, Liqun Yang, Zhoujun Li',venue:'Findings of EMNLP 2026',url:'https://aclanthology.org/2026.findings-emnlp.724/'},
+  {date:'2026-10-22',year:2026,title:'ProductWebBench: Evaluating Website Continuity Beyond Task Completion',authors:'Jiajun Wu, Jian Yang, Yaxin Du, …, <b>Wei Zhang</b>, et al.',venue:'arXiv · 2026',preprint:true,url:'https://arxiv.org/abs/2610.31118'},
+  {date:'2026-08-17',year:2026,title:'Every Coin Has Two Sides: On the Dual Nature of Generalization in On-Policy Distillation of Large Language Models',authors:'Zhaoyi Li, Deyang Kong, Yuan Wei, …, <b>Wei Zhang</b>, et al.',venue:'arXiv · 2026',preprint:true,url:'https://arxiv.org/abs/2608.16647'}
 );
 
 
